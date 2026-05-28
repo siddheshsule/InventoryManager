@@ -1,0 +1,19 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="swdz-YJ_60mWiCbUzqsu">
+    <mxGraphModel dx="1047" dy="623" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Pk5_Ft6JBqh07oQ7_x3U-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="UI Layer" vertex="1">
+          <mxGeometry height="320" width="250" x="50" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Pk5_Ft6JBqh07oQ7_x3U-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="Core Logic (Controller)" vertex="1">
+          <mxGeometry height="320" width="250" x="340" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Pk5_Ft6JBqh07oQ7_x3U-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="Data (Storage) Layer" vertex="1">
+          <mxGeometry height="320" width="250" x="650" y="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
