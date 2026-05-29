@@ -83,26 +83,11 @@ CMakeFiles/InventoryManager.dir/InventoryManager_autogen/mocs_compilation.cpp.s:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InventoryManager.dir/InventoryManager_autogen/mocs_compilation.cpp.s"
 	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\InventoryManager_autogen\mocs_compilation.cpp -o CMakeFiles\InventoryManager.dir\InventoryManager_autogen\mocs_compilation.cpp.s
 
-CMakeFiles/InventoryManager.dir/main.cpp.obj: CMakeFiles/InventoryManager.dir/flags.make
-CMakeFiles/InventoryManager.dir/main.cpp.obj: CMakeFiles/InventoryManager.dir/includes_CXX.rsp
-CMakeFiles/InventoryManager.dir/main.cpp.obj: C:/Users/siddh/OneDrive/Documents/QtProjects/InventoryManager/main.cpp
-CMakeFiles/InventoryManager.dir/main.cpp.obj: CMakeFiles/InventoryManager.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/InventoryManager.dir/main.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InventoryManager.dir/main.cpp.obj -MF CMakeFiles\InventoryManager.dir\main.cpp.obj.d -o CMakeFiles\InventoryManager.dir\main.cpp.obj -c C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\main.cpp
-
-CMakeFiles/InventoryManager.dir/main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InventoryManager.dir/main.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\main.cpp > CMakeFiles\InventoryManager.dir\main.cpp.i
-
-CMakeFiles/InventoryManager.dir/main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InventoryManager.dir/main.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\main.cpp -o CMakeFiles\InventoryManager.dir\main.cpp.s
-
 CMakeFiles/InventoryManager.dir/mainwindow.cpp.obj: CMakeFiles/InventoryManager.dir/flags.make
 CMakeFiles/InventoryManager.dir/mainwindow.cpp.obj: CMakeFiles/InventoryManager.dir/includes_CXX.rsp
 CMakeFiles/InventoryManager.dir/mainwindow.cpp.obj: C:/Users/siddh/OneDrive/Documents/QtProjects/InventoryManager/mainwindow.cpp
 CMakeFiles/InventoryManager.dir/mainwindow.cpp.obj: CMakeFiles/InventoryManager.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/InventoryManager.dir/mainwindow.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/InventoryManager.dir/mainwindow.cpp.obj"
 	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InventoryManager.dir/mainwindow.cpp.obj -MF CMakeFiles\InventoryManager.dir\mainwindow.cpp.obj.d -o CMakeFiles\InventoryManager.dir\mainwindow.cpp.obj -c C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\mainwindow.cpp
 
 CMakeFiles/InventoryManager.dir/mainwindow.cpp.i: cmake_force
@@ -113,18 +98,67 @@ CMakeFiles/InventoryManager.dir/mainwindow.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InventoryManager.dir/mainwindow.cpp.s"
 	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\mainwindow.cpp -o CMakeFiles\InventoryManager.dir\mainwindow.cpp.s
 
+CMakeFiles/InventoryManager.dir/main.cpp.obj: CMakeFiles/InventoryManager.dir/flags.make
+CMakeFiles/InventoryManager.dir/main.cpp.obj: CMakeFiles/InventoryManager.dir/includes_CXX.rsp
+CMakeFiles/InventoryManager.dir/main.cpp.obj: C:/Users/siddh/OneDrive/Documents/QtProjects/InventoryManager/main.cpp
+CMakeFiles/InventoryManager.dir/main.cpp.obj: CMakeFiles/InventoryManager.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/InventoryManager.dir/main.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InventoryManager.dir/main.cpp.obj -MF CMakeFiles\InventoryManager.dir\main.cpp.obj.d -o CMakeFiles\InventoryManager.dir\main.cpp.obj -c C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\main.cpp
+
+CMakeFiles/InventoryManager.dir/main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InventoryManager.dir/main.cpp.i"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\main.cpp > CMakeFiles\InventoryManager.dir\main.cpp.i
+
+CMakeFiles/InventoryManager.dir/main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InventoryManager.dir/main.cpp.s"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\main.cpp -o CMakeFiles\InventoryManager.dir\main.cpp.s
+
+CMakeFiles/InventoryManager.dir/storagehandler.cpp.obj: CMakeFiles/InventoryManager.dir/flags.make
+CMakeFiles/InventoryManager.dir/storagehandler.cpp.obj: CMakeFiles/InventoryManager.dir/includes_CXX.rsp
+CMakeFiles/InventoryManager.dir/storagehandler.cpp.obj: C:/Users/siddh/OneDrive/Documents/QtProjects/InventoryManager/storagehandler.cpp
+CMakeFiles/InventoryManager.dir/storagehandler.cpp.obj: CMakeFiles/InventoryManager.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/InventoryManager.dir/storagehandler.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InventoryManager.dir/storagehandler.cpp.obj -MF CMakeFiles\InventoryManager.dir\storagehandler.cpp.obj.d -o CMakeFiles\InventoryManager.dir\storagehandler.cpp.obj -c C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\storagehandler.cpp
+
+CMakeFiles/InventoryManager.dir/storagehandler.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InventoryManager.dir/storagehandler.cpp.i"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\storagehandler.cpp > CMakeFiles\InventoryManager.dir\storagehandler.cpp.i
+
+CMakeFiles/InventoryManager.dir/storagehandler.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InventoryManager.dir/storagehandler.cpp.s"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\storagehandler.cpp -o CMakeFiles\InventoryManager.dir\storagehandler.cpp.s
+
+CMakeFiles/InventoryManager.dir/inventorymanager.cpp.obj: CMakeFiles/InventoryManager.dir/flags.make
+CMakeFiles/InventoryManager.dir/inventorymanager.cpp.obj: CMakeFiles/InventoryManager.dir/includes_CXX.rsp
+CMakeFiles/InventoryManager.dir/inventorymanager.cpp.obj: C:/Users/siddh/OneDrive/Documents/QtProjects/InventoryManager/inventorymanager.cpp
+CMakeFiles/InventoryManager.dir/inventorymanager.cpp.obj: CMakeFiles/InventoryManager.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/InventoryManager.dir/inventorymanager.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/InventoryManager.dir/inventorymanager.cpp.obj -MF CMakeFiles\InventoryManager.dir\inventorymanager.cpp.obj.d -o CMakeFiles\InventoryManager.dir\inventorymanager.cpp.obj -c C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\inventorymanager.cpp
+
+CMakeFiles/InventoryManager.dir/inventorymanager.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/InventoryManager.dir/inventorymanager.cpp.i"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\inventorymanager.cpp > CMakeFiles\InventoryManager.dir\inventorymanager.cpp.i
+
+CMakeFiles/InventoryManager.dir/inventorymanager.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/InventoryManager.dir/inventorymanager.cpp.s"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\inventorymanager.cpp -o CMakeFiles\InventoryManager.dir\inventorymanager.cpp.s
+
 # Object files for target InventoryManager
 InventoryManager_OBJECTS = \
 "CMakeFiles/InventoryManager.dir/InventoryManager_autogen/mocs_compilation.cpp.obj" \
+"CMakeFiles/InventoryManager.dir/mainwindow.cpp.obj" \
 "CMakeFiles/InventoryManager.dir/main.cpp.obj" \
-"CMakeFiles/InventoryManager.dir/mainwindow.cpp.obj"
+"CMakeFiles/InventoryManager.dir/storagehandler.cpp.obj" \
+"CMakeFiles/InventoryManager.dir/inventorymanager.cpp.obj"
 
 # External object files for target InventoryManager
 InventoryManager_EXTERNAL_OBJECTS =
 
 InventoryManager.exe: CMakeFiles/InventoryManager.dir/InventoryManager_autogen/mocs_compilation.cpp.obj
-InventoryManager.exe: CMakeFiles/InventoryManager.dir/main.cpp.obj
 InventoryManager.exe: CMakeFiles/InventoryManager.dir/mainwindow.cpp.obj
+InventoryManager.exe: CMakeFiles/InventoryManager.dir/main.cpp.obj
+InventoryManager.exe: CMakeFiles/InventoryManager.dir/storagehandler.cpp.obj
+InventoryManager.exe: CMakeFiles/InventoryManager.dir/inventorymanager.cpp.obj
 InventoryManager.exe: CMakeFiles/InventoryManager.dir/build.make
 InventoryManager.exe: C:/Qt/6.11.0/mingw_64/lib/libQt6Widgets.a
 InventoryManager.exe: C:/Qt/6.11.0/mingw_64/lib/libQt6Gui.a
@@ -133,7 +167,7 @@ InventoryManager.exe: C:/Qt/6.11.0/mingw_64/lib/libQt6EntryPoint.a
 InventoryManager.exe: CMakeFiles/InventoryManager.dir/linkLibs.rsp
 InventoryManager.exe: CMakeFiles/InventoryManager.dir/objects1.rsp
 InventoryManager.exe: CMakeFiles/InventoryManager.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable InventoryManager.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\siddh\OneDrive\Documents\QtProjects\InventoryManager\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable InventoryManager.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\InventoryManager.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

@@ -7,10 +7,15 @@ qt_standard_project_setup()
 
 qt_add_executable(InventoryManager
     WIN32 MACOSX_BUNDLE
-    main.cpp
+
     mainwindow.cpp
     mainwindow.h
     mainwindow.ui
+    main.cpp
+    storagehandler.h storagehandler.cpp
+    inventorymanager.h inventorymanager.cpp
+    InventoryItem.h
+    Transaction.h
 )
 
 target_link_libraries(InventoryManager

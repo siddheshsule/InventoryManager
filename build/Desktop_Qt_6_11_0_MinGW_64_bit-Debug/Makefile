@@ -223,6 +223,30 @@ InventoryManager_autogen/mocs_compilation.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\InventoryManager.dir\build.make CMakeFiles/InventoryManager.dir/InventoryManager_autogen/mocs_compilation.cpp.s
 .PHONY : InventoryManager_autogen/mocs_compilation.cpp.s
 
+inventorymanager.obj: inventorymanager.cpp.obj
+.PHONY : inventorymanager.obj
+
+# target to build an object file
+inventorymanager.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\InventoryManager.dir\build.make CMakeFiles/InventoryManager.dir/inventorymanager.cpp.obj
+.PHONY : inventorymanager.cpp.obj
+
+inventorymanager.i: inventorymanager.cpp.i
+.PHONY : inventorymanager.i
+
+# target to preprocess a source file
+inventorymanager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\InventoryManager.dir\build.make CMakeFiles/InventoryManager.dir/inventorymanager.cpp.i
+.PHONY : inventorymanager.cpp.i
+
+inventorymanager.s: inventorymanager.cpp.s
+.PHONY : inventorymanager.s
+
+# target to generate assembly for a file
+inventorymanager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\InventoryManager.dir\build.make CMakeFiles/InventoryManager.dir/inventorymanager.cpp.s
+.PHONY : inventorymanager.cpp.s
+
 main.obj: main.cpp.obj
 .PHONY : main.obj
 
@@ -271,6 +295,30 @@ mainwindow.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\InventoryManager.dir\build.make CMakeFiles/InventoryManager.dir/mainwindow.cpp.s
 .PHONY : mainwindow.cpp.s
 
+storagehandler.obj: storagehandler.cpp.obj
+.PHONY : storagehandler.obj
+
+# target to build an object file
+storagehandler.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\InventoryManager.dir\build.make CMakeFiles/InventoryManager.dir/storagehandler.cpp.obj
+.PHONY : storagehandler.cpp.obj
+
+storagehandler.i: storagehandler.cpp.i
+.PHONY : storagehandler.i
+
+# target to preprocess a source file
+storagehandler.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\InventoryManager.dir\build.make CMakeFiles/InventoryManager.dir/storagehandler.cpp.i
+.PHONY : storagehandler.cpp.i
+
+storagehandler.s: storagehandler.cpp.s
+.PHONY : storagehandler.s
+
+# target to generate assembly for a file
+storagehandler.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\InventoryManager.dir\build.make CMakeFiles/InventoryManager.dir/storagehandler.cpp.s
+.PHONY : storagehandler.cpp.s
+
 # Help Target
 help:
 	@echo The following are some of the valid targets for this Makefile:
@@ -289,12 +337,18 @@ help:
 	@echo ... InventoryManager_autogen/mocs_compilation.obj
 	@echo ... InventoryManager_autogen/mocs_compilation.i
 	@echo ... InventoryManager_autogen/mocs_compilation.s
+	@echo ... inventorymanager.obj
+	@echo ... inventorymanager.i
+	@echo ... inventorymanager.s
 	@echo ... main.obj
 	@echo ... main.i
 	@echo ... main.s
 	@echo ... mainwindow.obj
 	@echo ... mainwindow.i
 	@echo ... mainwindow.s
+	@echo ... storagehandler.obj
+	@echo ... storagehandler.i
+	@echo ... storagehandler.s
 .PHONY : help
 
 
