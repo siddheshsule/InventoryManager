@@ -6,6 +6,7 @@
 #include<QDateTime>
 
 class InventoryItem {
+public:
     QUuid id;
     QString sku;
     QString name;
